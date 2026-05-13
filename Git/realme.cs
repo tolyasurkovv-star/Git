@@ -9,5 +9,6 @@ namespace Git
     internal class realme
     {
         private int _id;
+        private string _name;
     }
 }
